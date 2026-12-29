@@ -21,7 +21,11 @@ export const metadata = {
         images: ['/favicon.ico'],
     },
     icons: {
-        icon: '/favicon.ico',
+        icon: [
+            { url: '/favicon.ico', sizes: '16x16 32x32 48x48 256x256' },
+            { url: '/icon.svg', type: 'image/svg+xml' },
+        ],
+        apple: '/apple-touch-icon.png',
     },
 };
 
@@ -38,7 +42,6 @@ export default function RootLayout({
                     name="viewport"
                     content="width=device-width, initial-scale=1, shrink-to-fit=no"
                 />
-                <link rel="icon" type="image/x-icon" href="/favicon.ico" />
                 <link
                     href="https://fonts.googleapis.com/css?family=Rubik:300,400&display=swap"
                     rel="stylesheet"
