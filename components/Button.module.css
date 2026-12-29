@@ -8,7 +8,8 @@
     align-items: center;
     box-shadow: 0 8px 6px -6px var(--colour-text-light);
     cursor: pointer;
-    transition: transform var(--motion-duration) var(--motion-easing),
+    transition:
+        transform var(--motion-duration) var(--motion-easing),
         box-shadow var(--motion-duration) var(--motion-easing),
         background-color var(--motion-duration) var(--motion-easing);
     background-color: var(--colour-grey);

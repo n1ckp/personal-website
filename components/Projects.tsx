@@ -63,7 +63,7 @@ export default function Projects(): React.ReactElement {
                             )}
                             <p>{description}</p>
                         </li>
-                    )
+                    ),
                 )}
             </ul>
         </>

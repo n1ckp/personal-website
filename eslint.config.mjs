@@ -7,41 +7,47 @@ import globals from 'globals';
 import { version as reactVersion } from 'react';
 
 export default [
-  {
-    ignores: ['out', 'node_modules', '.next', '.eslintcache', '.prettierrc.js'],
-  },
-  {
-    files: ['**/*.{js,jsx,mjs,ts,tsx,mts,cts}'],
-    languageOptions: {
-      ecmaVersion: 'latest',
-      sourceType: 'module',
-      globals: {
-        React: 'readonly',
-        ...globals.browser,
-        ...globals.node,
-      },
+    {
+        ignores: [
+            'out',
+            'node_modules',
+            '.next',
+            '.eslintcache',
+            '.prettierrc.js',
+        ],
     },
-    settings: {
-      react: {
-        // 'detect' crashes eslint-plugin-react 7.37 on ESLint 10
-        version: reactVersion,
-      },
+    {
+        files: ['**/*.{js,jsx,mjs,ts,tsx,mts,cts}'],
+        languageOptions: {
+            ecmaVersion: 'latest',
+            sourceType: 'module',
+            globals: {
+                React: 'readonly',
+                ...globals.browser,
+                ...globals.node,
+            },
+        },
+        settings: {
+            react: {
+                // 'detect' crashes eslint-plugin-react 7.37 on ESLint 10
+                version: reactVersion,
+            },
+        },
+        plugins: {
+            react: reactPlugin,
+            'react-hooks': reactHooksPlugin,
+            '@next/next': nextPlugin,
+        },
+        rules: {
+            ...js.configs.recommended.rules,
+            ...reactPlugin.configs.recommended.rules,
+            ...reactHooksPlugin.configs.recommended.rules,
+            'react/react-in-jsx-scope': 'off',
+            'react/require-default-props': 'off',
+            'react/no-array-index-key': 'off',
+            'react/no-unused-prop-types': 'off',
+            'react/jsx-props-no-spreading': 'off',
+        },
     },
-    plugins: {
-      react: reactPlugin,
-      'react-hooks': reactHooksPlugin,
-      '@next/next': nextPlugin,
-    },
-    rules: {
-      ...js.configs.recommended.rules,
-      ...reactPlugin.configs.recommended.rules,
-      ...reactHooksPlugin.configs.recommended.rules,
-      'react/react-in-jsx-scope': 'off',
-      'react/require-default-props': 'off',
-      'react/no-array-index-key': 'off',
-      'react/no-unused-prop-types': 'off',
-      'react/jsx-props-no-spreading': 'off',
-    },
-  },
-  ...tseslint.configs.recommended,
+    ...tseslint.configs.recommended,
 ];

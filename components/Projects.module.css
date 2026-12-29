@@ -8,7 +8,8 @@
     padding: 16px;
     background-color: var(--colour-ui-card-bg);
     box-shadow: -4px 4px 0 var(--colour-ui-card-shadow);
-    transition: transform var(--motion-duration) var(--motion-easing),
+    transition:
+        transform var(--motion-duration) var(--motion-easing),
         box-shadow var(--motion-duration) var(--motion-easing);
     will-change: transform;
 }
