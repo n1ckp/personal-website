@@ -5,7 +5,7 @@
     "description": "Personal Website for Nick Phillips",
     "repository": "https://github.com/n1ckp/personal-website",
     "engines": {
-        "node": "22.x"
+        "node": "26.x"
     },
     "scripts": {
         "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
@@ -23,14 +23,14 @@
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@types/node": "^22.0.0",
+        "@types/node": "^26.0.0",
         "@types/react": "19.3.4",
         "eslint": "^10.17.0",
         "eslint-config-next": "16.5.3",
         "eslint-plugin-react-hooks": "^7.1.1",
         "globals": "^17.15.1",
         "husky": "^9.1.7",
-        "lint-staged": "^16.4.0",
+        "lint-staged": "^17.7.1",
         "prettier": "^3.10.3",
         "typescript": "^6.0.3"
     },
