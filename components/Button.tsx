@@ -14,9 +14,7 @@ const Button = ({
     onClick,
     children,
 }: ButtonComponentProps): React.ReactElement => {
-    const Wrapper = href
-        ? ('a' as keyof JSX.IntrinsicElements)
-        : ('button' as keyof JSX.IntrinsicElements);
+    const Wrapper: React.ElementType = href ? 'a' : 'button';
 
     const props: ButtonProps & { target?: string; rel?: string } = {};
 
