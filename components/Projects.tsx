@@ -39,29 +39,40 @@ export default function Projects(): React.ReactElement {
             <p>Stuff I work on in my limited spare time.</p>
             <ul className={styles.projects}>
                 {PROJECTS.map(
-                    ({ title, description, url, codeURL }: Project, i) => (
+                    (
+                        { title, description, url, codeURL, tags }: Project,
+                        i,
+                    ) => (
                         <li key={i}>
-                            {url && (
-                                <a
-                                    href={url}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
-                                    {title}&nbsp;➚
-                                </a>
-                            )}
-                            {!url && <p>{title}</p>}
-                            {codeURL && (
-                                <a
-                                    href={codeURL}
-                                    className={styles.codeURL}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
-                                    Code&nbsp;➚
-                                </a>
-                            )}
+                            <h3>{title}</h3>
                             <p>{description}</p>
+                            <ul className={styles.tags}>
+                                {tags.map((tag) => (
+                                    <li key={tag}>{tag}</li>
+                                ))}
+                            </ul>
+                            <div className={styles.links}>
+                                {url && (
+                                    <a
+                                        href={url}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`Visit ${title}`}
+                                    >
+                                        Visit&nbsp;➚
+                                    </a>
+                                )}
+                                {codeURL && (
+                                    <a
+                                        href={codeURL}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`Code for ${title}`}
+                                    >
+                                        Code&nbsp;➚
+                                    </a>
+                                )}
+                            </div>
                         </li>
                     ),
                 )}

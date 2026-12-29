@@ -3,7 +3,6 @@ import Contact from '../components/Contact';
 import Specialities from '../components/Specialities';
 import Projects from '../components/Projects';
 import Learning from '../components/Learning';
-import utilStyles from '../styles/utils.module.css';
 import styles from './page.module.css';
 
 const Home = (): React.ReactElement => (
@@ -11,7 +10,7 @@ const Home = (): React.ReactElement => (
         <h1 className={styles.mainHeader}>
             NICK<span>PHILLIPS</span>
         </h1>
-        <section className={utilStyles.headingMd}>
+        <section className={styles.intro}>
             <p>Hi. I&#39;m Nick. Software Engineer.</p>
             <p>I love working on solutions which make people happy.</p>
             <p>

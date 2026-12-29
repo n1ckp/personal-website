@@ -1,6 +1,5 @@
 .contact {
     display: flex;
-}
-.contact > * {
-    margin: 0 8px 8px 0;
+    flex-wrap: wrap;
+    gap: 12px;
 }

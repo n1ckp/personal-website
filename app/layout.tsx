@@ -50,7 +50,7 @@ export default function RootLayout({
                     content="width=device-width, initial-scale=1, shrink-to-fit=no"
                 />
                 <link
-                    href="https://fonts.googleapis.com/css?family=Rubik:300,400&display=swap"
+                    href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap"
                     rel="stylesheet"
                 />
             </head>

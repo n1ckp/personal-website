@@ -1,7 +1,16 @@
 .container {
-    max-width: 36rem;
-    padding: 0 1rem;
-    margin: 3rem auto 6rem;
+    max-width: 42rem;
+    padding: 0 1.25rem;
+    margin: 5rem auto 6rem;
+}
+
+.container section + section {
+    margin-top: 3.5rem;
+}
+
+/* Keep the contact buttons close to the intro */
+.container section:first-of-type + section {
+    margin-top: 1.75rem;
 }
 
 .header {
@@ -26,6 +35,6 @@
 
 @media only screen and (max-width: 640px) {
     .container {
-        margin: 1rem auto 3rem;
+        margin: 2.5rem auto 3rem;
     }
 }

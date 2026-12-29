@@ -1,23 +1,32 @@
 .button {
     padding: 8px 16px;
-    border-radius: 4px;
+    border-radius: 8px;
     border: 2px solid var(--colour-claret);
-    color: var(--colour-text-dark);
+    color: var(--colour-text);
+    font-weight: 500;
     display: flex;
     justify-content: center;
     align-items: center;
-    box-shadow: 0 8px 6px -6px var(--colour-text-light);
     cursor: pointer;
     transition:
         transform var(--motion-duration) var(--motion-easing),
-        box-shadow var(--motion-duration) var(--motion-easing),
-        background-color var(--motion-duration) var(--motion-easing);
-    background-color: var(--colour-grey);
+        background-position 260ms ease-out,
+        color var(--motion-duration) var(--motion-easing),
+        box-shadow var(--motion-duration) var(--motion-easing);
+    /* Claret half sits out of view and sweeps in on hover */
+    background: linear-gradient(
+            to right,
+            var(--colour-claret) 50%,
+            var(--colour-surface) 50%
+        )
+        100% 0 / 202% 100%;
 }
 
 .button:hover {
     text-decoration: none;
-    box-shadow: 0 18px 24px -12px var(--colour-ui-grey);
+    background-position: 0 0;
+    color: white;
+    box-shadow: 0 10px 20px -10px var(--colour-claret);
     transform: translateY(-3px);
 }
 
@@ -28,14 +37,4 @@
 .button:focus-visible {
     outline: 3px solid var(--focus-ring-color);
     outline-offset: 4px;
-}
-
-@media (prefers-color-scheme: dark) {
-    .button {
-        box-shadow: 0 8px 4px -4px black;
-    }
-
-    .button:hover {
-        box-shadow: 0 20px 10px -8px black;
-    }
 }

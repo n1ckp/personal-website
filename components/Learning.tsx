@@ -19,7 +19,7 @@ export default function Learning(): React.ReactElement {
                     <a href="https://www.codecademy.com/">Codecademy</a>
                 </li>
                 <li>
-                    <a href="https://www.udemy.com/">Udemy</a> (when the sale in
+                    <a href="https://www.udemy.com/">Udemy</a> (when the sale is
                     on for courses. Check reviews first)
                 </li>
                 <li>

@@ -1,20 +1,21 @@
 .mainHeader {
-    font-size: 24px;
-    font-weight: bolder;
-    margin-right: 48px;
-    letter-spacing: 3px;
-    color: var(--colour-text-dark);
+    font-size: clamp(2.1rem, 9vw, 3.6rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 0.03em;
+    margin: 0 0 1.5rem;
+    color: var(--colour-name-first);
 }
 
 .mainHeader > span {
-    color: var(--colour-claret);
+    color: var(--colour-name-last);
 }
 
-@media (prefers-color-scheme: dark) {
-    .mainHeader {
-        color: var(--colour-blue);
-    }
-    .mainHeader > span {
-        color: var(--colour-grey);
-    }
+.intro {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.intro > p {
+    margin: 0 0 0.75rem;
 }

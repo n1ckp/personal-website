@@ -1,17 +1,46 @@
 .specialities {
     display: flex;
     flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
 }
 
-.specialities > span {
-    margin: 0 8px 8px 0;
-    padding: 4px 8px;
+.specialities > li {
+    padding: 4px 12px;
     background-color: var(--colour-claret);
     color: white;
-    border-radius: 4px;
-    transition: scale 300ms;
+    border-radius: 999px;
+    font-size: 16px;
+    transition:
+        transform var(--motion-duration) var(--motion-easing),
+        background-color var(--motion-duration) var(--motion-easing),
+        color var(--motion-duration) var(--motion-easing),
+        box-shadow var(--motion-duration) var(--motion-easing);
 }
 
-.specialities > span:hover {
-    scale: 1.1;
+.specialities > li:hover {
+    transform: translateY(-4px) scale(1.06);
+    background-color: var(--colour-blue);
+    color: var(--colour-bg-dark);
+    box-shadow: 0 8px 20px -6px var(--colour-blue);
+}
+
+/* Only hide the skills when scripts and motion are available to reveal them */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+    .specialities:not(.visible) > li {
+        opacity: 0;
+    }
+
+    .visible > li {
+        animation: reveal 450ms var(--motion-easing) backwards;
+    }
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.92);
+    }
 }
