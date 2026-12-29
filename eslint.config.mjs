@@ -4,6 +4,7 @@ import reactPlugin from 'eslint-plugin-react';
 import reactHooksPlugin from 'eslint-plugin-react-hooks';
 import nextPlugin from '@next/eslint-plugin-next';
 import globals from 'globals';
+import { version as reactVersion } from 'react';
 
 export default [
   {
@@ -22,7 +23,8 @@ export default [
     },
     settings: {
       react: {
-        version: 'detect',
+        // 'detect' crashes eslint-plugin-react 7.37 on ESLint 10
+        version: reactVersion,
       },
     },
     plugins: {

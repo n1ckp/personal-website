@@ -4,6 +4,9 @@
     "private": true,
     "description": "Personal Website for Nick Phillips",
     "repository": "https://github.com/n1ckp/personal-website",
+    "engines": {
+        "node": "22.x"
+    },
     "scripts": {
         "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
         "dev": "next dev",
@@ -20,22 +23,34 @@
     },
     "devDependencies": {
         "@eslint/eslintrc": "^3.2.0",
-        "@eslint/js": "^9.39.5",
-        "@types/node": "^20.19.25",
+        "@eslint/js": "^10.0.1",
+        "@types/node": "^22.0.0",
         "@types/react": "19.3.4",
-        "eslint": "^9.39.5",
+        "eslint": "^10.17.0",
         "eslint-config-next": "16.5.3",
-        "eslint-plugin-react-hooks": "^5.1.0",
+        "eslint-plugin-react-hooks": "^7.1.1",
         "husky": "^9.1.7",
         "lint-staged": "^15.2.11",
         "prettier": "^2.0.5",
         "typescript": "^5.9.3"
     },
     "lint-staged": {
-        "*.js": "eslint --cache --fix",
-        "*.{js,css,md}": "prettier --write"
+        "*.{js,ts,tsx}": [
+            "eslint --cache --fix",
+            "prettier --write"
+        ],
+        "*.{css,md}": "prettier --write"
     },
     "overrides": {
-        "@types/react": "19.3.4"
+        "@types/react": "19.3.4",
+        "eslint-plugin-react": {
+            "eslint": "$eslint"
+        },
+        "eslint-plugin-import": {
+            "eslint": "$eslint"
+        },
+        "eslint-plugin-jsx-a11y": {
+            "eslint": "$eslint"
+        }
     }
 }
