@@ -8,7 +8,7 @@ import { version as reactVersion } from 'react';
 
 export default [
   {
-    ignores: ['out', 'node_modules', '.next', '.eslintcache', '.prettierrc.js', '.eslintrc.js'],
+    ignores: ['out', 'node_modules', '.next', '.eslintcache', '.prettierrc.js'],
   },
   {
     files: ['**/*.{js,jsx,mjs,ts,tsx,mts,cts}'],
