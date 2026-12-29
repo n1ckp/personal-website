@@ -1,5 +1,12 @@
 import '../styles/global.css';
 
+const shareImage = {
+    url: '/og-image.png',
+    width: 1200,
+    height: 630,
+    alt: 'Nick Phillips, Software Engineer, n1ck.dev',
+};
+
 export const metadata = {
     metadataBase: new URL('https://n1ck.dev'),
     title: 'Nick Phillips | Software Engineer',
@@ -10,7 +17,7 @@ export const metadata = {
         description:
             'Software Engineer specialising in Full-Stack Web Development.',
         url: 'https://n1ck.dev/',
-        images: ['/favicon.ico'],
+        images: [shareImage],
         type: 'website',
     },
     twitter: {
@@ -18,7 +25,7 @@ export const metadata = {
         title: 'Nick Phillips | Software Engineer',
         description:
             'Software Engineer specialising in Full-Stack Web Development.',
-        images: ['/favicon.ico'],
+        images: [shareImage],
     },
     icons: {
         icon: [
